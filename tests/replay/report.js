@@ -7,6 +7,20 @@ function fmtMs(ms) {
   return `${ms.toFixed(3)}ms`;
 }
 
+// Solomon Islands Time (SBT) is UTC+11 all year: no daylight saving.
+const SBT_OFFSET_MS = 11 * 60 * 60 * 1000;
+
+/**
+ * An ISO time such as "2026-04-04T20:30:00.000Z" as Solomon Islands Time,
+ * "2026-04-05 07:30:00". The instant is shifted before formatting, so the
+ * date rolls over correctly past midnight. (The issue times reach this
+ * report in UTC: buildAlerts.js stores them with toISOString().)
+ */
+function formatSbt(iso) {
+  const shifted = new Date(new Date(iso).getTime() + SBT_OFFSET_MS);
+  return shifted.toISOString().slice(0, 19).replace("T", " ");
+}
+
 function provenanceBadge(p) {
   return { confirmed: "CONFIRMED", interpolated: "interpolated", illustrative: "ILLUSTRATIVE" }[p] ?? p;
 }
@@ -43,7 +57,7 @@ export function renderMailaReplayReport(result) {
   push("|---|---|---|---|---|---|---|---|---|---|---|");
   for (const e of result.timeline) {
     push(
-      `| ${e.warningNumber} | ${e.issuedAt.replace("T", " ").replace(/\+.*/, "")} | ${provenanceBadge(e.provenance)} | ${e.msgType} | ${e.category ?? "-"} | ${e.severity} | ${e.affectedProvinces.join(", ") || "(none)"} | ${shortId(e.eventId)} | ${e.isReissue ? "yes" : "**no (new)**"} | ${e.lifecycleState} | ${e.sendTrigger ? "**yes**" : "no"} |`,
+      `| ${e.warningNumber} | ${formatSbt(e.issuedAt)} | ${provenanceBadge(e.provenance)} | ${e.msgType} | ${e.category ?? "-"} | ${e.severity} | ${e.affectedProvinces.join(", ") || "(none)"} | ${shortId(e.eventId)} | ${e.isReissue ? "yes" : "**no (new)**"} | ${e.lifecycleState} | ${e.sendTrigger ? "**yes**" : "no"} |`,
     );
   }
   push();

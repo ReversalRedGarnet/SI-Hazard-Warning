@@ -1,6 +1,6 @@
 # TC Maila Replay Report
 
-Generated 2026-09-22T11:47:03.717Z. Replays 21 reconstructed SIMS warnings for Tropical Cyclone Maila (5-11 Apr 2026) through ingestion's output shape -> dedup -> lifecycle -> geo mapping, in chronological order.
+Generated 2026-12-15T01:30:47.612Z. Replays 21 reconstructed SIMS warnings for Tropical Cyclone Maila (5-11 Apr 2026) through ingestion's output shape -> dedup -> lifecycle -> geo mapping, in chronological order.
 
 ## Data provenance — read this before trusting anything below
 
@@ -16,27 +16,27 @@ See `tests/replay/mailaWarnings.js`'s module comment for full citations. Hazard-
 
 | # | Issued (SBT) | Tier | msgType | Category | Severity | Provinces named | event_id | Reissue? | Lifecycle | Send? |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2 | 2026-04-04 20:30:00.000Z | CONFIRMED | Alert | Category 1 | Moderate | Choiseul, Isabel, Western | warning-2 | **no (new)** | NEW | **yes** |
-| 3 | 2026-04-05 02:30:00.000Z | interpolated | Alert | Category 2 | Moderate | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 4 | 2026-04-05 08:30:00.000Z | interpolated | Alert | Category 2 | Moderate | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 5 | 2026-04-05 14:30:00.000Z | interpolated | Alert | Category 2 | Moderate | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 6 | 2026-04-05 20:30:00.000Z | CONFIRMED | Alert | Category 3 | Severe | Choiseul, Isabel, Temotu, Western | warning-2 | yes | ESCALATED | **yes** |
-| 7 | 2026-04-06 02:30:00.000Z | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Temotu, Western | warning-2 | yes | UPDATED | no |
-| 8 | 2026-04-06 08:30:00.000Z | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Temotu, Western | warning-2 | yes | UPDATED | no |
-| 9 | 2026-04-06 14:30:00.000Z | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 10 | 2026-04-06 20:30:00.000Z | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 11 | 2026-04-07 02:30:00.000Z | CONFIRMED | Alert | Category 3 | Severe | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 12 | 2026-04-07 08:30:00.000Z | interpolated | Alert | Category 4 | Extreme | Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | ESCALATED | **yes** |
-| 13 | 2026-04-07 14:30:00.000Z | interpolated | Alert | Category 5 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 14 | 2026-04-07 20:30:00.000Z | interpolated | Alert | Category 4 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 15 | 2026-04-08 02:30:00.000Z | interpolated | Alert | Category 4 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 16 | 2026-04-08 08:30:00.000Z | interpolated | Alert | Category 4 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 17 | 2026-04-08 14:30:00.000Z | interpolated | Alert | Category 3 | Severe | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | WATCH | **yes** |
-| 18 | 2026-04-08 20:30:00.000Z | interpolated | Alert | Category 3 | Severe | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
-| 19 | 2026-04-09 02:30:00.000Z | interpolated | Alert | Category 2 | Moderate | Choiseul, Western | warning-2 | yes | ESCALATED | **yes** |
-| 20 | 2026-04-09 08:30:00.000Z | interpolated | Alert | Category 2 | Moderate | Western | warning-2 | yes | UPDATED | no |
-| 21 | 2026-04-09 20:30:00.000Z | interpolated | Alert | Category 1 | Minor | Western | warning-2 | yes | ESCALATED | **yes** |
-| 22 | 2026-04-10 20:30:00.000Z | ILLUSTRATIVE | Cancel | - | Minor | Western | warning-2 | yes | CANCELLED | **yes** |
+| 2 | 2026-04-05 07:30:00 | CONFIRMED | Alert | Category 1 | Moderate | Choiseul, Isabel, Western | warning-2 | **no (new)** | NEW | **yes** |
+| 3 | 2026-04-05 13:30:00 | interpolated | Alert | Category 2 | Moderate | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 4 | 2026-04-05 19:30:00 | interpolated | Alert | Category 2 | Moderate | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 5 | 2026-04-06 01:30:00 | interpolated | Alert | Category 2 | Moderate | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 6 | 2026-04-06 07:30:00 | CONFIRMED | Alert | Category 3 | Severe | Choiseul, Isabel, Temotu, Western | warning-2 | yes | ESCALATED | **yes** |
+| 7 | 2026-04-06 13:30:00 | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Temotu, Western | warning-2 | yes | UPDATED | no |
+| 8 | 2026-04-06 19:30:00 | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Temotu, Western | warning-2 | yes | UPDATED | no |
+| 9 | 2026-04-07 01:30:00 | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 10 | 2026-04-07 07:30:00 | interpolated | Alert | Category 3 | Severe | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 11 | 2026-04-07 13:30:00 | CONFIRMED | Alert | Category 3 | Severe | Choiseul, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 12 | 2026-04-07 19:30:00 | interpolated | Alert | Category 4 | Extreme | Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | ESCALATED | **yes** |
+| 13 | 2026-04-08 01:30:00 | interpolated | Alert | Category 5 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 14 | 2026-04-08 07:30:00 | interpolated | Alert | Category 4 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 15 | 2026-04-08 13:30:00 | interpolated | Alert | Category 4 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 16 | 2026-04-08 19:30:00 | interpolated | Alert | Category 4 | Extreme | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 17 | 2026-04-09 01:30:00 | interpolated | Alert | Category 3 | Severe | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | WATCH | **yes** |
+| 18 | 2026-04-09 07:30:00 | interpolated | Alert | Category 3 | Severe | Central, Choiseul, Guadalcanal, Honiara, Isabel, Western | warning-2 | yes | UPDATED | no |
+| 19 | 2026-04-09 13:30:00 | interpolated | Alert | Category 2 | Moderate | Choiseul, Western | warning-2 | yes | ESCALATED | **yes** |
+| 20 | 2026-04-09 19:30:00 | interpolated | Alert | Category 2 | Moderate | Western | warning-2 | yes | UPDATED | no |
+| 21 | 2026-04-10 07:30:00 | interpolated | Alert | Category 1 | Minor | Western | warning-2 | yes | ESCALATED | **yes** |
+| 22 | 2026-04-11 07:30:00 | ILLUSTRATIVE | Cancel | - | Minor | Western | warning-2 | yes | CANCELLED | **yes** |
 
 ## Dedup behavior
 
@@ -63,9 +63,9 @@ Two things explain every entry in that extra list, and neither is a pipeline def
 
 | Stage | Samples | Mean | Min | Max |
 |---|---|---|---|---|
-| dedup | 21 | 0.096ms | 0.032ms | 0.532ms |
-| lifecycle | 21 | 0.024ms | 0.006ms | 0.150ms |
-| geo | 21 | 125.935ms | 35.347ms | 222.330ms |
+| dedup | 21 | 0.077ms | 0.038ms | 0.284ms |
+| lifecycle | 21 | 0.017ms | 0.004ms | 0.109ms |
+| geo | 21 | 95.329ms | 35.226ms | 202.620ms |
 
 These times reflect pure in-memory computation on this dataset only (21 warnings, 10 boundary units) — they say nothing about real network/fetch latency, which doesn't exist in a fixture-driven replay. Useful as a relative comparison across stages and a regression baseline, not as a production latency estimate.
 
